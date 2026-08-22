@@ -1,5 +1,7 @@
 This file's code shall help user in finding important details of Sellers who sell any product in any city which can be downloaded in excel format. 
 
+## Please ignore the SERPAPI Key - it is exhausted & is of no use :)
+
 Important Seller details that shall be provided include -
 
 Seller Entity Name
