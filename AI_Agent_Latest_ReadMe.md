@@ -1,7 +1,5 @@
 This file's code shall help user in finding important details of Sellers who sell any product in any city which can be downloaded in excel format. 
 
-## Please ignore the SERPAPI Key - it is exhausted & is of no use :)
-
 Important Seller details that shall be provided include -
 
 Seller Entity Name
@@ -13,7 +11,7 @@ Google Rating
 Rating Count
 & so on.
 
-Code-details: Python and ADK has been used. A master agent (root_agent) orchestrates the workflow of fetching Seller-details by calling sub-agents which are mentioned in below steps:
+## Code-details: Python and ADK has been used. A master agent (root_agent) orchestrates the workflow of fetching Seller-details by calling sub-agents which are mentioned in below steps:
 
 Step1: 'SerpAPI_Seller_Agent' tool for getting a clean VALID JSON LIST of objects where each object (Seller entity data) contains:
        seller_entity_name, address, phone_number,
@@ -29,3 +27,5 @@ The final results from Step 2 and Step 3 are then published.
 
 P.S. Although prompt-based solutions might seem to work (e.g. Google's AI mode, ChatGPT etc.), there is a problem with scale (i.e., the number of results from prompts will be limited - e.g. AI Mode did not
 publish answer after 25 responses for a query - "Find seller details (Entity Name, GST, Annual Turnover, Google Rating) who sell TMT Bars in Chennai".
+
+Note: Please ignore the SERPAPI Key - it is exhausted & is of no use :)
